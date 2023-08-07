@@ -33,7 +33,40 @@
 
 ### Log Out
 
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+* As a logged in user, I want to log out via an easy to find log out button on the navigation bar. 
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
+
+## Business
+
+### Creating a Business
+
+* As a logged in user, I want to be able to create a business, such as restaurants, to the whelp homepage.
+  * While on the `/business` page:
+    * I can create a new business, which will include photos, hours, and other information.
+      * So I can share my new business with others.
+
+### Viewing a Business
+
+* As a logged in or logged out user, I want to be able to view an individual business with its relevant information.
+  * While on the `/business/:id` page: 
+    * I can view the specific business along with its associated information such as photos, hours, average rating, reviews, etc. 
+      * So that I can determine whether what restaurant will be a good option during that time.
+
+### Updating a Business
+
+* As a logged in user, I want to be able to update a business I have already created by clicking an Edit button associated with the business.
+  * While on the `/business/:id` page:
+    * I can click the "Edit" button to make changes for a business that I own.
+      * So that I can fix any errors in the information that have already been posted in my business.
+
+### Deleting a Business 
+
+* As a logged in user, I want to be able to delete a business I created by clicking a Delete button associated with the business.
+  * While on the `/business/:id` page: 
+    * I can click the "Delete" button to permanently delete a business I own. 
+      * So that when my business gets closed down permanently, I can easily remove it. 
+
+
+
