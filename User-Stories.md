@@ -40,33 +40,62 @@
 
 ## Business
 
-### Creating a Business
+### Creating Business
 
-* As a logged in user, I want to be able to create a business, such as restaurants, to the whelp homepage.
+* As a logged-in user, I want to be able to create a business, such as restaurants, to the whelp homepage.
   * While on the `/business` page:
     * I can create a new business, which will include photos, hours, and other information.
       * So I can share my new business with others.
 
-### Viewing a Business
+### Viewing Business
 
-* As a logged in or logged out user, I want to be able to view an individual business with its relevant information.
+* As a logged-in or logged-out user, I want to be able to view an individual business with its relevant information.
   * While on the `/business/:id` page: 
     * I can view the specific business along with its associated information such as photos, hours, average rating, reviews, etc. 
       * So that I can determine whether what restaurant will be a good option during that time.
 
-### Updating a Business
+### Updating Business
 
-* As a logged in user, I want to be able to update a business I have already created by clicking an Edit button associated with the business.
+* As a logged-in user, I want to be able to update a business I have already created by clicking an Edit button associated with the business.
   * While on the `/business/:id` page:
     * I can click the "Edit" button to make changes for a business that I own.
       * So that I can fix any errors in the information that have already been posted in my business.
 
-### Deleting a Business 
+### Deleting Business 
 
-* As a logged in user, I want to be able to delete a business I created by clicking a Delete button associated with the business.
+* As a logged-in user, I want to be able to delete a business I created by clicking a Delete button associated with the business.
   * While on the `/business/:id` page: 
     * I can click the "Delete" button to permanently delete a business I own. 
       * So that when my business gets closed down permanently, I can easily remove it. 
 
+## Review 
+
+### Creating Review 
+
+* As a logged-in user, I want to be able to create a new review for businesses that I have visited. 
+  * While on the `/business/:id/review` page: 
+    * I can create a new review which will include a description and a star rating. 
+      * So that I can share my experience with other users.
+
+### Viewing Review
+
+* As a logged-in or logged-out user, I want to be able to view a business with its corresponding reviews. 
+  * While on the `/business/:id` page:
+    * I can view the business information along with its reviews. 
+      * So that I can gain a better perspective on how well the business operates and treats its customers.
+
+### Updating Review 
+
+* As a logged-in user, I want to be able to edit a review I created by clicking an edit button associated with the review. 
+  * While on the `/business/review/:reviewid` page: 
+    * I can click the "Edit" button to make changes on a review that I have already posted. 
+      * So that I can fix any errors in my description or add more details. 
+
+### Deleting Review
+
+* As a logged-in user, I want to be able to delete a review I created by clicking a Delete button associated with the review. 
+  * While on the `/business/review/:reviewid` page:
+    * I can click the "Delete" button to permanently delete the review I posted. 
+      * So that if I decide I don't want to share my experience with that business, I can easily remove it. 
 
 
