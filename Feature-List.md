@@ -23,21 +23,21 @@ Whelp is a Yelp clone that allows users to discover and share their experiences 
 * Logged-in users can update a review they've already posted. 
 * Logged-in users can delete a review they've already posted.
 
-## 4. Search/Filters
+## 4. Business Owner Response to Reviews
 
-* Logged-in and logged-out users can utilize the search bar and filter function. 
-* Logged-in and logged-out users can view a list of search results 
-* Logged-in and logged-out users can search restaurants by name and/or location
-* Logged-in and logged-out users can filter restaurants by category, price, distance, etc. 
+* Logged-in and logged-out users can view the reviews that the business owner has responded to. 
+* Logged-in users can respond to reviews associated with their business. 
+* Logged-in users can update their response to reviews they've already responded to.
+* Logged-in users can delete their response to reviews they've already responded to.
 
 ## 5. Profile Page
 
 * Logged-in and logged-out users can view profile pages of other users. 
 * Logged-in users can edit information on their profile page. 
 
-## 6. Business Owner Response to Reviews
+## 6. Search/Filters
 
-* Logged-in and logged-out users can view the reviews that the business owner has responded to. 
-* Logged-in users can respond to reviews associated with their business. 
-* Logged-in users can update their response to reviews they've already responded to.
-* Logged-in users can delete their response to reviews they've already responded to.
+* Logged-in and logged-out users can utilize the search bar and filter function. 
+* Logged-in and logged-out users can view a list of search results 
+* Logged-in and logged-out users can search restaurants by name and/or location
+* Logged-in and logged-out users can filter restaurants by category, price, distance, etc. 
