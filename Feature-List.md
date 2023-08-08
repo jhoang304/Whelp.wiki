@@ -41,3 +41,8 @@ Whelp is a Yelp clone that allows users to discover and share their experiences 
 * Logged-in and logged-out users can view a list of search results 
 * Logged-in and logged-out users can search restaurants by name and/or location
 * Logged-in and logged-out users can filter restaurants by category, price, distance, etc. 
+
+## 7. Maps
+
+* Logged-in and logged-out users can utilize the map feature on the business details page 
+* Logged-in and logged-out users will be able to view exactly where the business is located in the general area
